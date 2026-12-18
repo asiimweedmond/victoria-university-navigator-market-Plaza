@@ -2,9 +2,9 @@
 
 A responsive, static campus-navigation website for Victoria University's Market Plaza Tower in Kampala, Uganda. It helps students, staff, and visitors find rooms and facilities, explore floor information, and follow room directions.
 
-**GitHub repository:** https://github.com/asiimweedmond/victoria-university-navigator-market-Plaza
+**Live website:** https://victoriauniversitymarketplazaguide.netlify.app/
 
-After deployment, the live site URLs are shown in the Netlify project dashboard and the repository's GitHub Pages environment.
+**GitHub repository:** https://github.com/asiimweedmond/victoria-university-navigator-market-Plaza
 
 ## Features
 
@@ -22,7 +22,7 @@ After deployment, the live site URLs are shown in the Netlify project dashboard 
 
 ### Use the live website
 
-Open the deployed site URL provided by Netlify or GitHub Pages in a modern web browser.
+Open [Victoria University Tower Navigator](https://victoriauniversitymarketplazaguide.netlify.app/) in a modern web browser.
 
 ### Run locally
 
