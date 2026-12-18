@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Student Guide – Victoria University Tower Navigator</title>
+  <meta name="description" content="A practical orientation guide to help new Victoria University students find lecture halls, labs, administrative offices, and essential campus facilities.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="info-page">
+  <!-- ── OFFICIAL INSTITUTIONAL HEADER ── -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="header-brand" aria-label="Victoria University Tower Navigator Home">
+        <img src="images/vu-logo.jpg" alt="Victoria University Logo" class="brand-logo">
+        <div class="brand-info">
+          <span class="brand-title">Victoria University</span>
+          <span class="brand-subtitle">Tower Navigator · Market Plaza</span>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="Primary Site Navigation">
+        <a href="index.html">Home</a>
+        <a href="directions.html">Rooms &amp; Directions</a>
+        <a href="new-student-guide.html" class="active">New Student Guide</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="about.html">About Us</a>
+      </nav>
+      <div class="header-search-wrapper">
+        <span class="header-search-icon">🔍</span>
+        <input
+          type="search"
+          id="globalSearch"
+          placeholder="Search room or facility…"
+          autocomplete="off"
+          aria-label="Search rooms"
+          spellcheck="false"
+        >
+        <div class="search-results" id="searchResults" role="listbox" aria-label="Search results"></div>
+            </div>
+            <button class="nav-hamburger" id="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false">&#9776;</button>
+        </div>
+    </header>
+  <!-- ── MOBILE SIDE DRAWER ── -->
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+  <nav class="nav-drawer" id="nav-drawer" aria-label="Mobile Navigation">
+    <div class="nav-drawer-header">
+      <a href="index.html" class="nav-drawer-brand" aria-label="Victoria University Home">
+        <img src="images/vu-logo.jpg" alt="VU Logo" class="nav-drawer-logo">
+        <div class="nav-drawer-brand-text">
+          <span class="nav-drawer-title">Victoria University</span>
+          <span class="nav-drawer-subtitle">Tower Navigator</span>
+        </div>
+      </a>
+      <button class="nav-drawer-close" id="nav-drawer-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <div class="nav-drawer-links">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Rooms &amp; Directions</a>
+      <a href="new-student-guide.html" class="active">New Student Guide</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="about.html">About Us</a>
+    </div>
+    <div class="nav-drawer-footer">Victoria University · Market Plaza Tower</div>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <span class="eyebrow">WELCOME TO VICTORIA UNIVERSITY</span>
+      <h2>New Student Campus Guide</h2>
+      <p>Welcome to Victoria University! Use this guide to quickly orient yourself around Market Plaza Tower, locate your lecture rooms, and find key university offices on your first day.</p>
+      <a class="primary-action" href="index.html">Explore the Campus Floor Maps &rarr;</a>
+    </section>
+
+    <section class="content-panel">
+      <div class="content-panel-header">
+        <span class="eyebrow">ESSENTIAL STUDENT DESTINATIONS</span>
+        <h2>Key Offices New Students May Need</h2>
+        <p class="content-panel-desc">Click any office below to jump directly to its step-by-step walking directions.</p>
+      </div>
+      <div class="guide-list">
+        <a href="directions.html#registration" class="guide-office-card">
+          <div class="guide-office-icon">📝</div>
+          <div class="guide-office-details">
+            <strong class="guide-office-title">Registration &amp; Admissions</strong>
+            <span class="guide-office-badge">Room B105 &middot; Basement 1</span>
+          </div>
+          <span class="guide-office-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="directions.html#student-support-office" class="guide-office-card">
+          <div class="guide-office-icon">🤝</div>
+          <div class="guide-office-details">
+            <strong class="guide-office-title">Student Support Office</strong>
+            <span class="guide-office-badge">Room G02 &middot; Ground Floor</span>
+          </div>
+          <span class="guide-office-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="directions.html#reception" class="guide-office-card">
+          <div class="guide-office-icon">🛎️</div>
+          <div class="guide-office-details">
+            <strong class="guide-office-title">Main Reception &amp; Helpdesk</strong>
+            <span class="guide-office-badge">Ground Floor</span>
+          </div>
+          <span class="guide-office-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="directions.html#ICT-Lab-1" class="guide-office-card">
+          <div class="guide-office-icon">💻</div>
+          <div class="guide-office-details">
+            <strong class="guide-office-title">ICT Computer Lab 1</strong>
+            <span class="guide-office-badge">Room 202 &middot; Floor 2</span>
+          </div>
+          <span class="guide-office-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="directions.html#sick-bay" class="guide-office-card">
+          <div class="guide-office-icon">🩺</div>
+          <div class="guide-office-details">
+            <strong class="guide-office-title">University Sick Bay</strong>
+            <span class="guide-office-badge">Room 307 &middot; Floor 3</span>
+          </div>
+          <span class="guide-office-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="directions.html#guild-office" class="guide-office-card">
+          <div class="guide-office-icon">🏛️</div>
+          <div class="guide-office-details">
+            <strong class="guide-office-title">Guild Office</strong>
+            <span class="guide-office-badge">Floor 6</span>
+          </div>
+          <span class="guide-office-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="directions.html#room-902" class="guide-office-card">
+          <div class="guide-office-icon">📚</div>
+          <div class="guide-office-details">
+            <strong class="guide-office-title">University Library</strong>
+            <span class="guide-office-badge">Room 902 &middot; Floor 9</span>
+          </div>
+          <span class="guide-office-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="directions.html#cafeteria" class="guide-office-card">
+          <div class="guide-office-icon">☕</div>
+          <div class="guide-office-details">
+            <strong class="guide-office-title">University Cafeteria</strong>
+            <span class="guide-office-badge">Room 901 &middot; Floor 9</span>
+          </div>
+          <span class="guide-office-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="tips-panel">
+      <h2>First-Day Orientation Tips</h2>
+      <ul>
+        <li>Note your lecture room code and floor before heading to campus each morning.</li>
+        <li>Elevators are located near the main entrance; stairs are accessible on each floor for quick transit.</li>
+        <li>If you are unsure of your lecture room, visit the Student Support Office on Ground Floor (G02).</li>
+        <li>For student ID cards, tuition payment clearances, or timetable questions, visit Academic Registration in Basement 1 (B105).</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ── OFFICIAL INSTITUTIONAL FOOTER ── -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-header">
+          <img src="images/vu-logo.jpg" alt="Victoria University Logo" class="footer-logo">
+          <div>
+            <h3>Victoria University</h3>
+            <span class="footer-tagline">The University of YOU</span>
+          </div>
+        </div>
+        <p>An official digital campus navigation portal for Victoria University students, faculty, staff and visitors at Market Plaza Tower.</p>
+        <p style="font-size:0.8rem; color:#94a3b8;">Victoria Towers, Plot 1-13 Jinja Road, Kampala, Uganda</p>
+      </div>
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <a href="index.html">Campus Home</a>
+        <a href="directions.html">Rooms &amp; Directions</a>
+        <a href="new-student-guide.html">New Student Guide</a>
+        <a href="facilities.html">Campus Facilities</a>
+        <a href="about.html">About VU Navigator</a>
+      </div>
+      <div class="footer-column">
+        <h4>Key Locations</h4>
+        <a href="directions.html#reception">Main Reception (Ground)</a>
+        <a href="directions.html#room-902">University Library (Floor 9)</a>
+        <a href="directions.html#cafeteria">Cafeteria (Floor 9)</a>
+        <a href="directions.html#ICT-Lab-1">ICT Computer Labs (Floor 2)</a>
+        <a href="directions.html#sick-bay">Sick Bay &amp; Health (Floor 3)</a>
+      </div>
+      <div class="footer-column">
+        <h4>Campus Assistance</h4>
+        <p>Need help locating an office, lecture room, or laboratory?</p>
+        <p>Use the live room search or check step-by-step walking guides.</p>
+        <a class="footer-cta" href="directions.html">Start Navigating &rarr;</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Victoria University Uganda. All Rights Reserved.</span>
+      <span>Victoria University Tower Navigator · Market Plaza</span>
+    </div>
+  </footer>
+</body>
+</html>

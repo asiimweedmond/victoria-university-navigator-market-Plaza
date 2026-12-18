@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Victoria University Tower Navigator – Official Campus Navigation</title>
+  <meta name="description" content="Official Victoria University campus navigation system for Market Plaza Tower. Find classrooms, administrative offices, labs, and facilities instantly.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body class="home-page">
+  <!-- ── OFFICIAL INSTITUTIONAL HEADER ── -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="header-brand" aria-label="Victoria University Tower Navigator Home">
+        <img src="images/vu-logo.jpg" alt="Victoria University Logo" class="brand-logo">
+        <div class="brand-info">
+          <span class="brand-title">Victoria University</span>
+          <span class="brand-subtitle">Tower Navigator &middot; Market Plaza</span>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="Primary Site Navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="directions.html">Rooms &amp; Directions</a>
+        <a href="new-student-guide.html">New Student Guide</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="about.html">About Us</a>
+      </nav>
+      <div class="header-search-wrapper">
+        <span class="header-search-icon">&#128269;</span>
+        <input
+          type="search"
+          id="globalSearch"
+          placeholder="Search room or facility&hellip;"
+          autocomplete="off"
+          aria-label="Search rooms"
+          spellcheck="false"
+        >
+        <div class="search-results" id="searchResults" role="listbox" aria-label="Search results"></div>
+      </div>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </header>
+  <!-- ── MOBILE SIDE DRAWER ── -->
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+  <nav class="nav-drawer" id="nav-drawer" aria-label="Mobile Navigation">
+    <div class="nav-drawer-header">
+      <a href="index.html" class="nav-drawer-brand" aria-label="Victoria University Home">
+        <img src="images/vu-logo.jpg" alt="VU Logo" class="nav-drawer-logo">
+        <div class="nav-drawer-brand-text">
+          <span class="nav-drawer-title">Victoria University</span>
+          <span class="nav-drawer-subtitle">Tower Navigator</span>
+        </div>
+      </a>
+      <button class="nav-drawer-close" id="nav-drawer-close" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <div class="nav-drawer-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="directions.html">Rooms &amp; Directions</a>
+      <a href="new-student-guide.html">New Student Guide</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="about.html">About Us</a>
+    </div>
+    <div class="nav-drawer-footer">Victoria University · Market Plaza Tower</div>
+  </nav>
+
+  <main>
+
+    <!-- ── FLOOR SELECTOR GRID ── -->
+    <div class="floor-selector" id="floorSelector">
+      <div class="floor-selector-header">
+        <h2>Select a Floor to Explore</h2>
+        <p class="floor-selector-desc">Choose any level to open interactive SVG floor plans and room rosters</p>
+      </div>
+      <div class="floor-grid">
+        <a href="floors/floor-b2.html" class="floor-btn basement" id="btn-b2" aria-label="Basement 2">
+          <span class="floor-number">B2</span>
+          <span class="floor-tag">Basement 2</span>
+        </a>
+        <a href="floors/floor-b1.html" class="floor-btn basement" id="btn-b1" aria-label="Basement 1">
+          <span class="floor-number">B1</span>
+          <span class="floor-tag">Basement 1</span>
+        </a>
+        <a href="floors/floor-g.html"  class="floor-btn ground"   id="btn-g"  aria-label="Ground Floor">
+          <span class="floor-number">G</span>
+          <span class="floor-tag">Main Entrance</span>
+        </a>
+        <a href="floors/floor-1.html"  class="floor-btn"          id="btn-1"  aria-label="Floor 1">
+          <span class="floor-number">1</span>
+          <span class="floor-tag">Floor 1</span>
+        </a>
+        <a href="floors/floor-2.html"  class="floor-btn"          id="btn-2"  aria-label="Floor 2">
+          <span class="floor-number">2</span>
+          <span class="floor-tag">Floor 2</span>
+        </a>
+        <a href="floors/floor-3.html"  class="floor-btn"          id="btn-3"  aria-label="Floor 3">
+          <span class="floor-number">3</span>
+          <span class="floor-tag">Floor 3</span>
+        </a>
+        <a href="floors/floor-4.html"  class="floor-btn"          id="btn-4"  aria-label="Floor 4">
+          <span class="floor-number">4</span>
+          <span class="floor-tag">Floor 4</span>
+        </a>
+        <a href="floors/floor-5.html"  class="floor-btn"          id="btn-5"  aria-label="Floor 5">
+          <span class="floor-number">5</span>
+          <span class="floor-tag">Floor 5</span>
+        </a>
+        <a href="floors/floor-6.html"  class="floor-btn"          id="btn-6"  aria-label="Floor 6">
+          <span class="floor-number">6</span>
+          <span class="floor-tag">Floor 6</span>
+        </a>
+        <a href="floors/floor-7.html"  class="floor-btn"          id="btn-7"  aria-label="Floor 7">
+          <span class="floor-number">7</span>
+          <span class="floor-tag">Floor 7</span>
+        </a>
+        <a href="floors/floor-8.html"  class="floor-btn"          id="btn-8"  aria-label="Floor 8">
+          <span class="floor-number">8</span>
+          <span class="floor-tag">Floor 8</span>
+        </a>
+        <a href="floors/floor-9.html"  class="floor-btn"          id="btn-9"  aria-label="Floor 9">
+          <span class="floor-number">9</span>
+          <span class="floor-tag">Floor 9</span>
+        </a>
+      </div>
+
+      <div class="building-info">
+        <p>📍 <strong>Main Entrance:</strong> Ground Floor, Market Plaza</p>
+        <p>🛗 <strong>Elevators &amp; Stairs:</strong> Access to all floors B2 through Floor 9</p>
+        <p>🔍 <strong>Room Navigation:</strong> Search room code or click floor for layout map</p>
+        <p>🎓 <strong>Student Inquiries:</strong> Student Support Office on Ground Floor (G02)</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ── OFFICIAL INSTITUTIONAL FOOTER ── -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-header">
+          <img src="images/vu-logo.jpg" alt="Victoria University Logo" class="footer-logo">
+          <div>
+            <h3>Victoria University</h3>
+            <span class="footer-tagline">The University of YOU</span>
+          </div>
+        </div>
+        <p>An official digital campus navigation portal for Victoria University students, faculty, staff and visitors at Market Plaza Tower.</p>
+        <p style="font-size:0.8rem; color:#94a3b8;">Victoria Towers, Plot 1-13 Jinja Road, Kampala, Uganda</p>
+      </div>
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <a href="index.html">Campus Home</a>
+        <a href="directions.html">Rooms &amp; Directions</a>
+        <a href="new-student-guide.html">New Student Guide</a>
+        <a href="facilities.html">Campus Facilities</a>
+        <a href="about.html">About VU Navigator</a>
+      </div>
+      <div class="footer-column">
+        <h4>Key Locations</h4>
+        <a href="directions.html#reception">Main Reception (Ground)</a>
+        <a href="directions.html#room-902">University Library (Floor 9)</a>
+        <a href="directions.html#cafeteria">Cafeteria (Floor 9)</a>
+        <a href="directions.html#ICT-Lab-1">ICT Computer Labs (Floor 2)</a>
+        <a href="directions.html#sick-bay">Sick Bay &amp; Health (Floor 3)</a>
+      </div>
+      <div class="footer-column">
+        <h4>Campus Assistance</h4>
+        <p>Need help locating an office, lecture room, or laboratory?</p>
+        <p>Use the live room search or check step-by-step walking guides.</p>
+        <a class="footer-cta" href="directions.html">Start Navigating &rarr;</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Victoria University Uganda. All Rights Reserved.</span>
+      <span>Victoria University Tower Navigator · Market Plaza</span>
+    </div>
+  </footer>
+</body>
+
+</html>
