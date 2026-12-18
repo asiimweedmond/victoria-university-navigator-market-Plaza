@@ -93,7 +93,7 @@ There is no build step or package installation for the current website.
 
 The static site can be deployed from this GitHub repository to Netlify and GitHub Pages. Netlify uses the included `netlify.toml` configuration (no build command; publish directory `.`) and deploys new commits when the repository is connected. `.netlifyignore` keeps source-only files out of the published site.
 
-The workflow at `.github/workflows/deploy-pages.yml` enables and publishes GitHub Pages when changes are pushed to `main` (and can also be started manually from GitHub Actions).
+Before the first deployment, open the repository's **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The workflow at `.github/workflows/deploy-pages.yml` then publishes to GitHub Pages when changes are pushed to `main` (and can also be started manually from GitHub Actions).
 
 To publish an update:
 
